@@ -1,4 +1,4 @@
-## Functions and Programs in Python (Quick Study Notes)
+## Functions and Programs in Python
 
 ### What is a program?
 - A program is code that is executed **top to bottom**.

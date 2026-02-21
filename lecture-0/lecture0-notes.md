@@ -461,4 +461,89 @@ hello(name)
 # Output without passing the expected arguments
 hello()
 ```
+Test out your code yourself. Notice how the first `hello` will behave as you might expect, and the second hello, which is not passed a value, will, 
+by default, output `hello, world`.
 
+- We don’t have to have our function at the start of our program. We can move it down, but we need to tell the interpreter that we have a `main` function and a separate `hello` function.
+
+```python
+def main():
+
+    # Output using our own function
+    name = input("What's your name? ")
+    hello(name)
+
+    # Output without passing the expected arguments
+    hello()
+
+
+# Create our own function
+def hello(to="world"):
+    print("hello,", to)
+```
+This alone, however, will create an error of sorts. If we run `python hello.py`, nothing happens! The reason for this is that nothing in this code is actually calling the `main` 
+function and bringing our program to life.
+
+- The following very small modification will call the `main` function and restore our program to working order:
+
+```python
+def main():
+
+    # Output using our own function
+    name = input("What's your name? ")
+    hello(name)
+
+    # Output without passing the expected arguments
+    hello()
+
+
+# Create our own function
+def hello(to="world"):
+    print("hello,", to)
+
+
+main()
+```
+
+# Returning Values
+- - -
+
+You can imagine many scenarios where you don’t just want a function to perform an action but also to return a value back to the main function. For example, rather than 
+simply printing the calculation of `x + y`, you may want a function to return the value of this calculation back to another part of your program. This “passing back” of a 
+value we call a `return` value.
+
+- Returning to our `calculator.py` code by typing `code calculator.py`. Erase all code there. Rework the code as follows:
+
+```python
+def main():
+    x = int(input("What's x? "))
+    print("x squared is", square(x))
+
+
+def square(n):
+    return n * n
+
+
+main()
+```
+Effectively, `x` is passed to `square`. Then, the calculation of `x * x` is returned back to the main function.
+
+# Summing up
+- - -
+
+Through the work of this single lecture, you have learned abilities that you will use countless times in your own programs. You have learned about…
+
+- Creating your first programs in Python;
+- Functions;
+- Bugs;
+- Variables;
+- Comments;
+- Pseudocode;
+- Strings;
+- Parameters;
+- Formatted Strings;
+- Integers;
+- Principles of readability;
+- Floats;
+- Creating your own functions; and
+- Return values.

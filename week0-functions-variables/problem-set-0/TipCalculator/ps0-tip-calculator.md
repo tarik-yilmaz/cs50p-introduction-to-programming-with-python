@@ -118,4 +118,4 @@ In your terminal, execute the below to submit your work.
 ```text
 submit50 cs50/problems/2022/python/tip
 ```
-
+jdkjck

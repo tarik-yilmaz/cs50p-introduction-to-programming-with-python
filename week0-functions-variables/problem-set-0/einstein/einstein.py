@@ -8,4 +8,5 @@ speedOfLight = 300000000
 def joule() :
     return mass * pow(speedOfLight, 2)
 
+# Call and print the function
 print(f"{joule()}")

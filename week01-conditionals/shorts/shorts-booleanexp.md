@@ -1,4 +1,4 @@
-## Boolean Expressions in Python
+## Boolean Expressions
 
 ### What is a Boolean expression?
 - A Boolean expression is a **question** that evaluates to:

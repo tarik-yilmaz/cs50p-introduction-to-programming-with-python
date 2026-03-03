@@ -1,4 +1,4 @@
-## Conditionals in Python (Quick Study Notes)
+## Conditionals
 
 ### What are conditionals?
 - Conditionals let a program **ask questions** and **take different paths** depending on the answers.

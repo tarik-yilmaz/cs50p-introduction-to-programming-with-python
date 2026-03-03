@@ -1,4 +1,4 @@
-## Variables in Python
+## Variables
 
 ### Why variables?
 - Some values in a program may **change while the program runs** (e.g., time, time zone).

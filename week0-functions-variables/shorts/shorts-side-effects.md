@@ -1,4 +1,4 @@
-## Side Effects in Python (Quick Study Notes)
+## Side Effects
 
 ### Outputs of a function
 - **Return value**: a value a function gives back to the caller using `return`.

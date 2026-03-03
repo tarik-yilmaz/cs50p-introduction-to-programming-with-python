@@ -1,4 +1,4 @@
-## Functions and Programs in Python
+## Functions and Programs
 
 ### What is a program?
 - A program is code that is executed **top to bottom**.

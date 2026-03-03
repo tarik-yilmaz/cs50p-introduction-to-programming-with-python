@@ -1,4 +1,4 @@
-## Return Values in Python (Quick Study Notes)
+## Return Values
 
 ### Problem: side effects vs. reusable results
 - A function can:

@@ -1,4 +1,4 @@
-# CS50P Short: Tuples
+# Tuples
 - - -
 
 This short introduces **tuples** in Python and shows how they can be used to group multiple values together, using geographic coordinates as an example.

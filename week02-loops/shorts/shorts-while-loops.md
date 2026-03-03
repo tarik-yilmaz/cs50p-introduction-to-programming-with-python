@@ -1,4 +1,4 @@
-# CS50P Short: While Loops
+# While Loops
 - - -
 
 This short explains **while loops** using a real-world example: checking soil moisture to decide when to water a plant.

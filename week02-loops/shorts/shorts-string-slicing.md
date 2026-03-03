@@ -1,4 +1,4 @@
-# CS50P Short: String Slicing
+# String Slicing
 - - -
 
 This short introduces **string slicing** in Python: how to take a **substring** (part of a string) from a larger string.

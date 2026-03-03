@@ -1,4 +1,4 @@
-# CS50P Short: Lists
+# Lists
 - - -
 
 This short introduces **lists** in Python and several common list methods by using a “race results” example inspired by *Super Mario Kart*.

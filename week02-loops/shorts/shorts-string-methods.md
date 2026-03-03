@@ -1,4 +1,4 @@
-# CS50P Short: String Methods
+# String Methods
 - - -
 
 This short introduces common **string methods** (functions that belong to strings) using a list of messy TV show titles as an example.

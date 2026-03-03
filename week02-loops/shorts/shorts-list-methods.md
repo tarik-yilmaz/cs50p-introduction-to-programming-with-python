@@ -1,4 +1,4 @@
-# CS50P Short: List Methods
+# List Methods
 - - -
 
 This short introduces a few **list methods** (functions that manipulate lists) using a game example inspired by **Sokoban**.

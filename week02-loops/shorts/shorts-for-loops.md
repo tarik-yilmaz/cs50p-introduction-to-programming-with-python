@@ -1,4 +1,4 @@
-# CS50P Short: For Loops
+# For Loops
 - - -
 
 This short shows how **for loops** help you avoid repeating code by doing something **for each item** in a list.

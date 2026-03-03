@@ -1,4 +1,4 @@
-# CS50P Short: List and Dictionary Comprehensions
+# List and Dictionary Comprehensions
 - - -
 
 In Python, a **comprehension** is a quick way to build a **new list** or **new dictionary** from data you already have.

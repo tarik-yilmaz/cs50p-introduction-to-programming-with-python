@@ -1,4 +1,4 @@
-# CS50P Short: Dictionaries
+# Dictionaries
 - - -
 
 ## What is a dictionary?

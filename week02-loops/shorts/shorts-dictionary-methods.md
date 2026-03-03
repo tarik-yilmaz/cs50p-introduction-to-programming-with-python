@@ -1,4 +1,4 @@
-# CS50P Short: Dictionary Methods
+# Dictionary Methods
 - - -
 
 This short introduces common **dictionary methods** in Python by building a small “Spelling Bee”-style game.

@@ -14,12 +14,6 @@ def date():
                 month, day, year = prompt.split("/")
                 month, day, year = int(month), int (day), int(year)
 
-                # Raise error if month and day are out of bounds
-                if not(1 <= month <= 12 and 1 <= day <= 31):
-                    raise ValueError
-
-                print(f"{year}-{month:02}-{day:02}")
-                break
             except ValueError:
                 print("Input format should be MM/DD/YYYY or Month DD, YYYY!")
                 continue
@@ -39,14 +33,17 @@ def date():
                 day = int(day)
                 year =  int(year)
 
-                if not (1 <= month <= 12 and 1 <= day <= 31):
-                    raise ValueError
-
-                print(f"{year}-{month:02}-{day:02}")
-                break
             except ValueError:
                 print("Input format should be MM/DD/YYYY or Month DD, YYYY!")
                 continue
+
+        # Raise error if month and day are out of bounds
+        if not (1 <= month <= 12 and 1 <= day <= 31):
+            raise ValueError
+
+        # Print the conversion
+        print(f"{year}-{month:02}-{day:02}")
+        break
 
 # Function for converting month to an integer using index + 1, bcs indices starts always at 0
 def month_converter(month):

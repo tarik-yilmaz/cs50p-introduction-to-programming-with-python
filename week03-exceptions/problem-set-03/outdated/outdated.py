@@ -37,9 +37,9 @@ def date():
                 print("Input format should be MM/DD/YYYY or Month DD, YYYY!")
                 continue
 
-        # Raise error if month and day are out of bounds
+        # Prompt the user again if month and day are out of bounds
         if not (1 <= month <= 12 and 1 <= day <= 31):
-            raise ValueError
+            continue
 
         # Print the conversion
         print(f"{year}-{month:02}-{day:02}")

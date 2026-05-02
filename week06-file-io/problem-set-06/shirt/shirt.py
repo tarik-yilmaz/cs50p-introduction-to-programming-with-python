@@ -28,7 +28,7 @@ to share a photo of yourself wearing your virtual shirt in any of CS50’s commu
 Hints
 Note that you can determine a file’s extension with os.path.splitext, per docs.python.org/3/library/os.path.html#os.path.splitext.
 Note that open can raise a FileNotFoundError, per docs.python.org/3/library/exceptions.html#FileNotFoundError.
-Note that the Pillow package comes with quite a few classes and methods, per pypi.org/project/Pillow. You might find its handbook and reference helpful to skim. You can install the package with:
+Note that the Pillow package comes with quite a few classes and methods, per pypi.org/final-project/Pillow. You might find its handbook and reference helpful to skim. You can install the package with:
 pip install Pillow
 You can open an image (e.g., shirt.png) with code like:
 

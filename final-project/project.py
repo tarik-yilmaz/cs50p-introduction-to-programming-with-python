@@ -1,14 +1,34 @@
-import cmath, pyfiglet
+import cmath
+from pyfiglet import Figlet
+f = Figlet(font='starwars')
 
 
 def main():
-    ...
-
+    introduction()
+    usage()
 
 def usage():
-    print("*******************************************************")
-    print("*******************************************************")
+    print("\n---Enter one of the following---")
+    print("h:  Print the usage")
+    print("1:  Calculate the greatest common divisor (Gcd)")
+    print("2:  Calculate the least common multiple (lcm)")
+    print("3:  Check if a number is prime")
+    print("4:  Get all the prime factors of a numer")
+    print("5:  Generate a fibonacci sequence")
+    print("6:  Simplify a fraction")
+    print("7:  Solve a quadratic function")
+    print("8:  Convert a decimal number to binary")
+    print("9:  Convert a binary number to decimal")
 
+
+def introduction():
+    print("**********************************************************")
+    print("**********************************************************")
+    print(f.renderText('House'), end="")
+    print(f.renderText('Of'), end="")
+    print(f.renderText('Math'), end="")
+    print("**********************************************************")
+    print("**********************************************************")
 
 def calculate_gcd(a, b):
     # Convert numbers to positive values to handle negative inputs correctly.

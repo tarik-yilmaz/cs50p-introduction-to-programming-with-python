@@ -1,6 +1,6 @@
 import pytest
 
-def test_usaga():
+def test_usage():
     ...
 
 def test_calculate_gcd(a, b):

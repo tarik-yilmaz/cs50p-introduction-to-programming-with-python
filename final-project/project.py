@@ -7,9 +7,29 @@ def main():
     introduction()
     usage()
 
+
+    while True:
+        user_input = input("What shall we calculate: ")
+        match user_input.lower():
+            case 'h':
+                usage()
+            case 'q':
+                print("Goodbye!")
+                break
+            case "1":
+                a, b = input("Enter two numbers, separated with comma: ").lstrip().split(",")
+
+                a = int(a)
+                b = int(b)
+
+                print(f"The greatest common divisor of {a} and {b} is {calculate_gcd(a, b)}")
+
+
+
 def usage():
     print("\n---Enter one of the following---")
     print("h:  Print the usage")
+    print("q:  To end the program")
     print("1:  Calculate the greatest common divisor (Gcd)")
     print("2:  Calculate the least common multiple (lcm)")
     print("3:  Check if a number is prime")

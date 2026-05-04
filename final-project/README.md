@@ -1,7 +1,8 @@
 # House of Math
-### Video Demo: 
-### Description:
 
+### Video URL: 
+
+### Description:
 **House of Math** is a command-line math calculator for various mathematical functions. It is build modular with functions and is therefore easily extensible.
 The idea came from the purpose of my study at the Technical University of Applied Sciences in Vienna, where I'm currently pursuing a degree in Computer Science.
 It is often the case that I need some mathematical functions and have always have to search in browser for the function and so I have to open more than two or three browser.

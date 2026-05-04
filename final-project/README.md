@@ -2,6 +2,12 @@
 
 ### Video URL: 
 
+### Who am I?
+Name: Tarik Yilmaz
+Github: `tarik-yilmaz`
+Location: Austria/Vienna
+Date of recording: 05/04/2026
+
 ### Description:
 **House of Math** is a command-line math calculator for various mathematical functions. It is build modular with functions and is therefore easily extensible.
 The idea came from the purpose of my study at the Technical University of Applied Sciences in Vienna, where I'm currently pursuing a degree in Computer Science.

@@ -161,8 +161,8 @@ def generate_fibonacci(n):
     sequence = []
 
     # Fibonacci starts with 0 and 1.
-    a = 0
-    b = 1
+    a = [0]
+    b = [1]
 
     # Negative positions are not allowed.
     if n < 0:

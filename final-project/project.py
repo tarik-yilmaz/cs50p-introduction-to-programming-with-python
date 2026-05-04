@@ -19,52 +19,76 @@ def run():
                 break
 
             case '1':
-                a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
-                a = int(a)
-                b = int(b)
-                print(f"The greatest common divisor of {a} and {b} is {calculate_gcd(a, b)}")
+                try:
+                    a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
+                    a = int(a)
+                    b = int(b)
+                    print(f"The greatest common divisor of {a} and {b} is {calculate_gcd(a, b)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '2':
-                a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
-                a = int(a)
-                b = int(b)
-                print(f"The least common multiple of {a} and {b} is {calculate_lcm(a, b)}")
+                try:
+                    a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
+                    a = int(a)
+                    b = int(b)
+                    print(f"The least common multiple of {a} and {b} is {calculate_lcm(a, b)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '3':
-                number = int(input("Enter a number: ").lstrip())
-                print(f"The number {number} is {is_prime(number)}")
+                try:
+                    number = int(input("Enter a number: ").lstrip())
+                    print(f"The number {number} is {is_prime(number)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '4':
-                number = int(input("Enter a number: ").lstrip())
-                print(f"The prime factors of {number} is {get_prime_factors(number)}")
+                try:
+                    number = int(input("Enter a number: ").lstrip())
+                    print(f"The prime factors of {number} is {get_prime_factors(number)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '5':
-                number = int(input("Enter a number: ").lstrip())
-                print(f"The fibonacci sequenze for {number} is: {generate_fibonacci(number)}")
+                try:
+                    number = int(input("Enter a number: ").lstrip())
+                    print(f"The fibonacci sequenze for {number} is: {generate_fibonacci(number)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '6':
-                a, b = input("Enter a fraction separated with \"/\": ").lstrip().split("/")
-                a = int(a)
-                b = int(b)
-                print(f"Simplyfing the fraction {a} / {b} = {simplify_fraction(a, b)}")
+                try:
+                    a, b = input("Enter a fraction separated with \"/\": ").lstrip().split("/")
+                    a = int(a)
+                    b = int(b)
+                    print(f"Simplyfing the fraction {a} / {b} = {simplify_fraction(a, b)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '7':
-                a, b, c = (input("Enter three integers separated with a comma: ").lstrip().split(","))
-                a = int(a)
-                b = int(b)
-                c = int(c)
-
-                print(f"The solutions to the quadratic function of {a}, {b}, and {c} is: {solve_quadratic(a, b, c)}")
+                try:
+                    a, b, c = (input("Enter three integers separated with a comma: ").lstrip().split(","))
+                    a = int(a)
+                    b = int(b)
+                    c = int(c)
+                    print(f"The solutions to the quadratic function of {a}, {b}, and {c} is: {solve_quadratic(a, b, c)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '8':
-                number = int(input("Enter an integer: ").lstrip())
-
-                print(f"The conversion of {number} to binary is: {decimal_to_binary(number)}")
+                try:
+                    number = int(input("Enter an integer: ").lstrip())
+                    print(f"The conversion of {number} to binary is: {decimal_to_binary(number)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
             case '9':
-                number = input("Enter a binary number: ").lstrip()
-                print(f"The conversion of the binary number {number} is: {binary_to_decimal(number)}")
-
+                try:
+                    number = input("Enter a binary number: ").lstrip()
+                    print(f"The conversion of the binary number {number} is: {binary_to_decimal(number)}")
+                except ValueError as error:
+                    print(f"Invalid input: {error}")
 
 def usage():
     print("\n---Enter one of the following---")
@@ -157,32 +181,23 @@ def get_prime_factors(n):
 
 
 def generate_fibonacci(n):
-    # Create an empty list
+    # Negative positions are not allowed.
+    if n < 0:
+        raise ValueError("Input must not be negative")
+
+    # Store the Fibonacci sequence in a list.
     sequence = []
 
     # Fibonacci starts with 0 and 1.
-    a = [0]
-    b = [1]
+    a = 0
+    b = 1
 
-    # Negative positions are not allowed.
-    if n < 0:
-        raise ValueError("Input must be positive")
-
-    # The 0th Fibonacci number is 0.
-    elif n == 0:
-        return 0
-
-    # The 1st Fibonacci number is 1.
-    elif n == 1:
-        return b
-
-    # Calculate the nth Fibonacci number iteratively.
-    else:
-        for i in range(n):
-            sequence.append(a)
-            c = a + b
-            a = b
-            b = c
+    # Generate n Fibonacci numbers.
+    for i in range(n):
+        sequence.append(a)
+        c = a + b
+        a = b
+        b = c
 
     return sequence
 

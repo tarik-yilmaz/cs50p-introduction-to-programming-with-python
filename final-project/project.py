@@ -6,8 +6,9 @@ f = Figlet(font='starwars')
 def main():
     introduction()
     usage()
+    run()
 
-
+def run():
     while True:
         user_input = input("What shall we calculate: ")
         match user_input.lower():
@@ -63,6 +64,7 @@ def main():
             case '9':
                 number = input("Enter a binary number: ").lstrip()
                 print(f"The conversion of the binary number {number} is: {binary_to_decimal(number)}")
+
 
 def usage():
     print("\n---Enter one of the following---")

@@ -1,6 +1,6 @@
 # House of Math
 
-### Video URL: 
+### Video URL: https://youtu.be/z4qAIKWrdKA
 
 ### Who am I?
 Name: Tarik Yilmaz

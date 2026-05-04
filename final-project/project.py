@@ -16,15 +16,53 @@ def main():
             case 'q':
                 print("Goodbye!")
                 break
-            case "1":
-                a, b = input("Enter two numbers, separated with comma: ").lstrip().split(",")
 
+            case '1':
+                a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
                 a = int(a)
                 b = int(b)
-
                 print(f"The greatest common divisor of {a} and {b} is {calculate_gcd(a, b)}")
 
+            case '2':
+                a, b = input("Enter two numbers, separated with a comma: ").lstrip().split(",")
+                a = int(a)
+                b = int(b)
+                print(f"The least common multiple of {a} and {b} is {calculate_lcm(a, b)}")
 
+            case '3':
+                number = int(input("Enter a number: ").lstrip())
+                print(f"The number {number} is {is_prime(number)}")
+
+            case '4':
+                number = int(input("Enter a number: ").lstrip())
+                print(f"The prime factors of {number} is {get_prime_factors(number)}")
+
+            case '5':
+                number = int(input("Enter a number: ").lstrip())
+                print(f"The fibonacci sequenze for {number} is: {generate_fibonacci(number)}")
+
+            case '6':
+                a, b = input("Enter a fraction separated with \"/\": ").lstrip().split("/")
+                a = int(a)
+                b = int(b)
+                print(f"Simplyfing the fraction {a} / {b} = {simplify_fraction(a, b)}")
+
+            case '7':
+                a, b, c = (input("Enter three integers separated with a comma: ").lstrip().split(","))
+                a = int(a)
+                b = int(b)
+                c = int(c)
+
+                print(f"The solutions to the quadratic function of {a}, {b}, and {c} is: {solve_quadratic(a, b, c)}")
+
+            case '8':
+                number = int(input("Enter an integer: ").lstrip())
+
+                print(f"The conversion of {number} to binary is: {decimal_to_binary(number)}")
+
+            case '9':
+                number = input("Enter a binary number: ").lstrip()
+                print(f"The conversion of the binary number {number} is: {binary_to_decimal(number)}")
 
 def usage():
     print("\n---Enter one of the following---")
@@ -87,14 +125,14 @@ def is_prime(n):
 
     # Numbers less than or equal to 1 are not prime.
     if n <= 1:
-        return False
+        return "not prime."
 
     # Check if n has any divisor other than 1 and itself.
     for i in range(2, n):
         if n % i == 0:
-            return False
+            return "not prime."
 
-    return True
+    return "prime."
 
 
 def get_prime_factors(n):
@@ -117,6 +155,9 @@ def get_prime_factors(n):
 
 
 def generate_fibonacci(n):
+    # Create an empty list
+    sequence = []
+
     # Fibonacci starts with 0 and 1.
     a = 0
     b = 1
@@ -135,12 +176,13 @@ def generate_fibonacci(n):
 
     # Calculate the nth Fibonacci number iteratively.
     else:
-        for i in range(1, n):
+        for i in range(n):
+            sequence.append(a)
             c = a + b
             a = b
             b = c
 
-    return b
+    return sequence
 
 
 def simplify_fraction(numerator, denominator):
@@ -159,7 +201,7 @@ def simplify_fraction(numerator, denominator):
         simplified_numerator *= -1
         simplified_denominator *= -1
 
-    return simplified_numerator, simplified_denominator
+    return f"{simplified_numerator}/{simplified_denominator}"
 
 
 def solve_quadratic(a, b, c):
